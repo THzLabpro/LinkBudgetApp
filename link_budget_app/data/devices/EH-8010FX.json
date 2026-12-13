@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "name": "EH-8010FX",
+  "type": "radio",
+  "manual": {
+    "filename": "PB_Unified E-band FAMILY.pdf",
+    "page": 8
+  },
+  "bands_ghz": [
+    [
+      71,
+      76
+    ],
+    [
+      81,
+      86
+    ]
+  ],
+  "profiles": [
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 1758,
+      "modulation": "QAM128",
+      "tx_power_dbm": 14.0,
+      "receiver_threshold_dbm": -50.0,
+      "capacity_mbps": 10000,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 1758,
+      "modulation": "QAM64",
+      "tx_power_dbm": 14.0,
+      "receiver_threshold_dbm": -53.0,
+      "capacity_mbps": 8100,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 1758,
+      "modulation": "QAM32",
+      "tx_power_dbm": 15.0,
+      "receiver_threshold_dbm": -56.0,
+      "capacity_mbps": 6800,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 1758,
+      "modulation": "QAM16",
+      "tx_power_dbm": 16.0,
+      "receiver_threshold_dbm": -59.0,
+      "capacity_mbps": 5400,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 1758,
+      "modulation": "8PSK",
+      "tx_power_dbm": 17.0,
+      "receiver_threshold_dbm": -62.0,
+      "capacity_mbps": 4000,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 1758,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -66.0,
+      "capacity_mbps": 2700,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 879,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -69.0,
+      "capacity_mbps": 1300,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 439,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -72.0,
+      "capacity_mbps": 680,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 2000,
+      "occupied_bw_mhz": 439,
+      "modulation": "BPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -75.0,
+      "capacity_mbps": 330,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.9 表 6，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 1250,
+      "occupied_bw_mhz": 1250,
+      "modulation": "QAM32",
+      "tx_power_dbm": 16.0,
+      "receiver_threshold_dbm": -55.5,
+      "capacity_mbps": 5000,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 7，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 1250,
+      "occupied_bw_mhz": 1250,
+      "modulation": "QAM16",
+      "tx_power_dbm": 16.0,
+      "receiver_threshold_dbm": -58.5,
+      "capacity_mbps": 3900,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 7，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 1250,
+      "occupied_bw_mhz": 1250,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -64.0,
+      "capacity_mbps": 2100,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 7，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 1250,
+      "occupied_bw_mhz": 625,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -67.0,
+      "capacity_mbps": 1000,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 7，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 1250,
+      "occupied_bw_mhz": 312.5,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -70.0,
+      "capacity_mbps": 530,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 7，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 1250,
+      "occupied_bw_mhz": 312.5,
+      "modulation": "BPSK",
+      "tx_power_dbm": 18.0,
+      "receiver_threshold_dbm": -75.0,
+      "capacity_mbps": 210,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 7，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 500,
+      "occupied_bw_mhz": 500,
+      "modulation": "QAM32",
+      "tx_power_dbm": 16.5,
+      "receiver_threshold_dbm": -58.5,
+      "capacity_mbps": 2000,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 8，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 500,
+      "occupied_bw_mhz": 500,
+      "modulation": "QAM16",
+      "tx_power_dbm": 16.5,
+      "receiver_threshold_dbm": -62.5,
+      "capacity_mbps": 1500,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 8，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 500,
+      "occupied_bw_mhz": 500,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.5,
+      "receiver_threshold_dbm": -68.0,
+      "capacity_mbps": 800,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 8，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 500,
+      "occupied_bw_mhz": 250,
+      "modulation": "BPSK",
+      "tx_power_dbm": 18.5,
+      "receiver_threshold_dbm": -74.0,
+      "capacity_mbps": 200,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 8，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 500,
+      "occupied_bw_mhz": 125,
+      "modulation": "BPSK",
+      "tx_power_dbm": 18.5,
+      "receiver_threshold_dbm": -79.0,
+      "capacity_mbps": 80,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 8，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 250,
+      "occupied_bw_mhz": 250,
+      "modulation": "QAM32",
+      "tx_power_dbm": 16.5,
+      "receiver_threshold_dbm": -61.5,
+      "capacity_mbps": 1000,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 9，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 250,
+      "occupied_bw_mhz": 250,
+      "modulation": "QAM16",
+      "tx_power_dbm": 16.5,
+      "receiver_threshold_dbm": -65.5,
+      "capacity_mbps": 750,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 9，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 250,
+      "occupied_bw_mhz": 250,
+      "modulation": "QPSK",
+      "tx_power_dbm": 18.5,
+      "receiver_threshold_dbm": -71.0,
+      "capacity_mbps": 400,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 9，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 250,
+      "occupied_bw_mhz": 125,
+      "modulation": "BPSK",
+      "tx_power_dbm": 18.5,
+      "receiver_threshold_dbm": -77.0,
+      "capacity_mbps": 100,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 9，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    },
+    {
+      "channel_bw_mhz": 250,
+      "occupied_bw_mhz": 62.5,
+      "modulation": "BPSK",
+      "tx_power_dbm": 18.5,
+      "receiver_threshold_dbm": -82.0,
+      "capacity_mbps": 40,
+      "freq_min_ghz": 71.0,
+      "freq_max_ghz": 86.0,
+      "notes": "Siklu EtherHaul-8010FX Product Description.pdf p.10 表 9，BER=1e-6",
+      "bands_ghz": [
+        [
+          71.0,
+          76.0
+        ],
+        [
+          81.0,
+          86.0
+        ]
+      ]
+    }
+  ]
+}

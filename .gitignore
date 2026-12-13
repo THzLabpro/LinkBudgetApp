@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build_metrics/
+dist_metrics/
+*.spec
+.venv/
+venv/
+*.xlsx
+!link_budget_app/data/oxygen.xlsx
+!link_budget_app/data/water_vapor.xlsx
+
+设备库/.迁移记录/

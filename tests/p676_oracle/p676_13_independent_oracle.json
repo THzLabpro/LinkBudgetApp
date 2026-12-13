@@ -1,0 +1,90 @@
+{
+  "recommendation": "ITU-R P.676-13 (08/2022)",
+  "official_docx_sha256": "59826e466e5fcd524668f04759ccb8ffbbad9c159d8ab70090bca0855a6324a0",
+  "official_pdf_sha256": "8c09b2d2c120bdae33f60c2a7abff873374d54075ce0dc71060de8a5507bbe2f",
+  "oxygen_table_sha256": "c7709849109cb8a6e5eb780f295433e9a3b88337da731411ac4614eaff3f8cca",
+  "water_table_sha256": "d6e1c75b04e79d601c62f2a749b0eb42a2c5a0f7a19d1da73e803e7fb1215ee3",
+  "official_numerical_examples": "No tabulated Annex 1 numerical example was identified for attenuation, phase dispersion, and group delay; figures are illustrative only.",
+  "oracle_method": "Independent 60-digit mpmath transcription of Annex 1 equations (1)-(9) and (24)-(25); no production linkcalc.p676 call.",
+  "table_samples": {
+    "table_1_oxygen": [
+      {"zero_based_index": 0, "role": "first", "values": [50.474214, 0.975, 9.651, 6.69, 0.0, 2.566, 6.85]},
+      {"zero_based_index": 22, "role": "middle", "values": [61.800158, 2275.9, 0.91, 12.63, 0.0, 5.014, -6.619]},
+      {"zero_based_index": 37, "role": "nearest line above 110 GHz", "values": [118.750334, 940.3, 0.01, 16.64, 0.0, -0.439, 0.079]},
+      {"zero_based_index": 43, "role": "last", "values": [834.145546, 183.1, 0.145, 14.7, 0.0, 0.0, 0.0]}
+    ],
+    "table_2_water_vapour": [
+      {"zero_based_index": 0, "role": "first", "values": [22.23508, 0.1079, 2.144, 26.38, 0.76, 5.087, 1.0]},
+      {"zero_based_index": 17, "role": "middle", "values": [504.482692, 0.0124, 6.731, 16.12, 0.61, 4.01, 0.45]},
+      {"zero_based_index": 2, "role": "nearest line above 110 GHz", "values": [119.99594, 0.0007, 8.353, 29.48, 0.7, 4.78, 0.79]},
+      {"zero_based_index": 34, "role": "last", "values": [1780.0, 17506.0, 0.952, 196.3, 2.0, 24.15, 5.0]}
+    ]
+  },
+  "specific_effect_cases": [
+    {
+      "id": "dry_off_line_100ghz",
+      "frequency_ghz": 100.0,
+      "total_pressure_hpa": 1013.25,
+      "water_vapour_density_g_m3": 0.0,
+      "temperature_k": 288.15,
+      "expected": {
+        "oxygen_db_per_km": 0.033212323589101124,
+        "water_db_per_km": 0.0,
+        "phase_dispersion_deg_per_km": 30.62732296561154,
+        "molecular_dispersion_group_delay_ps_per_km": -0.029197119698464818
+      }
+    },
+    {
+      "id": "dry_110ghz",
+      "frequency_ghz": 110.0,
+      "total_pressure_hpa": 658.8,
+      "water_vapour_density_g_m3": 0.0,
+      "temperature_k": 260.75,
+      "expected": {
+        "oxygen_db_per_km": 0.042699076633776485,
+        "water_db_per_km": 0.0,
+        "phase_dispersion_deg_per_km": 24.108792064153413,
+        "molecular_dispersion_group_delay_ps_per_km": 0.2052114681131079
+      }
+    },
+    {
+      "id": "wet_110ghz",
+      "frequency_ghz": 110.0,
+      "total_pressure_hpa": 658.8,
+      "water_vapour_density_g_m3": 0.8706,
+      "temperature_k": 260.75,
+      "expected": {
+        "oxygen_db_per_km": 0.04264253766607209,
+        "water_db_per_km": 0.04666938848338558,
+        "phase_dispersion_deg_per_km": 20.282627534315434,
+        "molecular_dispersion_group_delay_ps_per_km": 0.5135660651499967
+      }
+    },
+    {
+      "id": "oxygen_line_118_750334ghz",
+      "frequency_ghz": 118.750334,
+      "total_pressure_hpa": 1013.25,
+      "water_vapour_density_g_m3": 7.5,
+      "temperature_k": 288.15,
+      "expected": {
+        "oxygen_db_per_km": 1.3335288688235916,
+        "water_db_per_km": 0.6100550021139888,
+        "phase_dispersion_deg_per_km": -1.290266411921663,
+        "molecular_dispersion_group_delay_ps_per_km": -11.661569530219765
+      }
+    },
+    {
+      "id": "water_line_119_99594ghz",
+      "frequency_ghz": 119.99594,
+      "total_pressure_hpa": 1013.25,
+      "water_vapour_density_g_m3": 7.5,
+      "temperature_k": 288.15,
+      "expected": {
+        "oxygen_db_per_km": 0.8819356348679069,
+        "water_db_per_km": 0.6247859487100756,
+        "phase_dispersion_deg_per_km": 1.8005609128577231,
+        "molecular_dispersion_group_delay_ps_per_km": -0.6363782335244694
+      }
+    }
+  ]
+}

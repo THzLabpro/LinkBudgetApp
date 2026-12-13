@@ -1,0 +1,10 @@
+[
+  {
+    "name": "干燥",
+    "temperature_c": 25.0,
+    "relative_humidity_pct": 0.0,
+    "rain_rate_mm_per_h": 0.0,
+    "fog_liquid_water_g_per_m3": 0.0,
+    "pressure_hpa": 1013.25
+  }
+]

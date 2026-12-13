@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "templates": [
+    {
+      "name": "自研基带-默认",
+      "kind": "snr_backoff",
+      "notes": "工程默认值；正式项目应使用实测 EVM、BER、ACPR 或厂家指标修正。",
+      "modulation_profiles": [
+        {
+          "modulation": "BPSK",
+          "bits_per_symbol": 1,
+          "required_snr_db": 6.0,
+          "p1db_backoff_db": 3.0,
+          "notes": ""
+        },
+        {
+          "modulation": "QPSK",
+          "bits_per_symbol": 2,
+          "required_snr_db": 6.0,
+          "p1db_backoff_db": 4.0,
+          "notes": ""
+        },
+        {
+          "modulation": "16QAM",
+          "bits_per_symbol": 4,
+          "required_snr_db": 18.0,
+          "p1db_backoff_db": 6.0,
+          "notes": ""
+        },
+        {
+          "modulation": "32QAM",
+          "bits_per_symbol": 5,
+          "required_snr_db": 21.0,
+          "p1db_backoff_db": 6.5,
+          "notes": ""
+        },
+        {
+          "modulation": "64QAM",
+          "bits_per_symbol": 6,
+          "required_snr_db": 24.0,
+          "p1db_backoff_db": 7.0,
+          "notes": ""
+        },
+        {
+          "modulation": "128QAM",
+          "bits_per_symbol": 7,
+          "required_snr_db": 27.0,
+          "p1db_backoff_db": 7.5,
+          "notes": ""
+        },
+        {
+          "modulation": "256QAM",
+          "bits_per_symbol": 8,
+          "required_snr_db": 30.0,
+          "p1db_backoff_db": 8.0,
+          "notes": ""
+        }
+      ],
+      "device_profile": null
+    },
+    {
+      "name": "自研基带-ZU27DR",
+      "kind": "snr_backoff",
+      "notes": "工程默认值；正式项目应使用实测 EVM、BER、ACPR 或厂家指标修正。",
+      "modulation_profiles": [
+        {
+          "modulation": "BPSK",
+          "bits_per_symbol": 1,
+          "required_snr_db": 6.0,
+          "p1db_backoff_db": 3.0,
+          "notes": ""
+        },
+        {
+          "modulation": "QPSK",
+          "bits_per_symbol": 2,
+          "required_snr_db": 6.0,
+          "p1db_backoff_db": 4.0,
+          "notes": ""
+        },
+        {
+          "modulation": "16QAM",
+          "bits_per_symbol": 4,
+          "required_snr_db": 18.0,
+          "p1db_backoff_db": 6.0,
+          "notes": ""
+        },
+        {
+          "modulation": "64QAM",
+          "bits_per_symbol": 6,
+          "required_snr_db": 24.0,
+          "p1db_backoff_db": 7.0,
+          "notes": ""
+        },
+        {
+          "modulation": "256QAM",
+          "bits_per_symbol": 8,
+          "required_snr_db": 30.0,
+          "p1db_backoff_db": 8.0,
+          "notes": ""
+        }
+      ],
+      "device_profile": null
+    }
+  ]
+}

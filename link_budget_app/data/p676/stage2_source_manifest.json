@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-23T01:13:38.1858178+08:00",
+  "scope": "Reference ITU-R propagation recommendations (P.838-3, P.840-9, P.526-16).",
+  "sources": [
+    {
+      "recommendation": "ITU-R P.838-3",
+      "version_status": "in force",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.838-3-200503-I!!PDF-E.pdf",
+      "file": "reference/itu/R-REC-P.838-3-200503-I-PDF-E.pdf",
+      "size_bytes": 338506,
+      "sha256": "3ab7482993e51fc63c5127a72e9e8930614e73652ac614882760817e7c1469cb",
+      "downloaded_at": "2026-07-23T01:13:38.1858178+08:00",
+      "status": "official_source",
+      "formulae": "equations (1)-(5), Tables 1-5"
+    },
+    {
+      "recommendation": "ITU-R P.840-9",
+      "version_status": "in force",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.840-9-202308-I!!PDF-E.pdf",
+      "file": "reference/itu/R-REC-P.840-9-202308-I-PDF-E.pdf",
+      "size_bytes": 443711,
+      "sha256": "cd554242549a4f3c5854133dce6f7f93dd86e04cfa8a20b5c1ff5fe9357f37b6",
+      "downloaded_at": "2026-07-23T01:13:38.1858178+08:00",
+      "status": "official_source",
+      "formulae": "Annex 1 equations (1)-(12)"
+    },
+    {
+      "recommendation": "ITU-R P.526-16",
+      "version_status": "in force",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.526-16-202511-I!!PDF-E.pdf",
+      "file": "reference/itu/R-REC-P.526-16-202511-I-PDF-E.pdf",
+      "size_bytes": 2704574,
+      "sha256": "7647c3cb3873dc0389a7007f487728359551ed82468a5677b7cd09430875f23d",
+      "downloaded_at": "2026-07-23T01:13:38.1858178+08:00",
+      "status": "official_source",
+      "formulae": "section 4.1 equations (26), (30), and (31)"
+    }
+  ]
+}

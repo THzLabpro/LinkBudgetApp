@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "frequency_ghz": {
+    "start": 100.0,
+    "stop": 350.0,
+    "step": 0.1
+  },
+  "distance_km": {
+    "start": 0.1,
+    "stop": 10.0,
+    "step": 0.1
+  },
+  "diameter_m": {
+    "start": 0.1,
+    "stop": 0.5,
+    "step": 0.01
+  },
+  "aperture_efficiency_pct": 40.0,
+  "surface_rms_m": null,
+  "apply_surface_rms": false,
+  "pointing_errors_deg": [
+    0.05,
+    0.1
+  ],
+  "valley_threshold_db": 1.0,
+  "top_n": 3,
+  "polarization": "horizontal",
+  "path_elevation_deg": 0.0,
+  "weather_scenarios": [
+    {
+      "scenario_id": "cold_dry",
+      "scenario_name": "低温干燥",
+      "temperature_c": -20.0,
+      "relative_humidity_pct": 20.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 0.0,
+      "fog_liquid_water_g_per_m3": 0.0
+    },
+    {
+      "scenario_id": "standard_clear",
+      "scenario_name": "标准晴空",
+      "temperature_c": 15.0,
+      "relative_humidity_pct": 50.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 0.0,
+      "fog_liquid_water_g_per_m3": 0.0
+    },
+    {
+      "scenario_id": "hot_humid",
+      "scenario_name": "高温高湿",
+      "temperature_c": 35.0,
+      "relative_humidity_pct": 90.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 0.0,
+      "fog_liquid_water_g_per_m3": 0.0
+    },
+    {
+      "scenario_id": "light_rain",
+      "scenario_name": "小雨",
+      "temperature_c": 20.0,
+      "relative_humidity_pct": 90.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 2.0,
+      "fog_liquid_water_g_per_m3": 0.0
+    },
+    {
+      "scenario_id": "medium_rain",
+      "scenario_name": "中雨",
+      "temperature_c": 20.0,
+      "relative_humidity_pct": 95.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 10.0,
+      "fog_liquid_water_g_per_m3": 0.0
+    },
+    {
+      "scenario_id": "heavy_rain",
+      "scenario_name": "大雨",
+      "temperature_c": 20.0,
+      "relative_humidity_pct": 100.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 25.0,
+      "fog_liquid_water_g_per_m3": 0.0
+    },
+    {
+      "scenario_id": "medium_fog",
+      "scenario_name": "中等雾",
+      "temperature_c": 10.0,
+      "relative_humidity_pct": 100.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 0.0,
+      "fog_liquid_water_g_per_m3": 0.05
+    },
+    {
+      "scenario_id": "dense_fog",
+      "scenario_name": "浓雾",
+      "temperature_c": 5.0,
+      "relative_humidity_pct": 100.0,
+      "pressure_hpa": 1013.25,
+      "rain_rate_mm_per_h": 0.0,
+      "fog_liquid_water_g_per_m3": 0.5
+    }
+  ],
+  "plots": {
+    "representative_scenario_ids": [
+      "standard_clear",
+      "heavy_rain",
+      "dense_fog"
+    ],
+    "representative_diameter_m": 0.3,
+    "representative_pointing_error_deg": 0.05,
+    "component_distance_km": 5.0,
+    "coverage_distances_km": [
+      1.0,
+      5.0,
+      10.0
+    ],
+    "mark_absorption_peaks": true,
+    "mark_fog_boundary_ghz": true,
+    "png_dpi": 180
+  }
+}
